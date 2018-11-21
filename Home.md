@@ -3,7 +3,7 @@
 ## Below is the ABC pipeline to choose the best model and estimate the parameter values. 
 Each rectangle represents a step in the model and each oval is a file input/output.
 
-Detailed instructions for each step of the pipeline can be found on the corresponding links in the wiki table of contents: https://bitbucket.org/agladstein/macsswig_simsaj/wiki/browse/ 
+Detailed instructions for each step of the pipeline can be found on the corresponding links in the wiki table of contents.
 
 ![AJ_ABC_pipeline_detailed.jpg](https://bitbucket.org/repo/go7AnX/images/1876088113-AJ_ABC_pipeline_detailed.jpg)
 
