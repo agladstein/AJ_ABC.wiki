@@ -2,7 +2,7 @@
 https://doi.org/10.1093/molbev/msz047
 
 ## Below is the ABC pipeline to choose the best model and estimate the parameter values. 
-Each rectangle represents a step in the model and each oval is a file input/output.
+Each rectangle represents a step in the pipeline and each oval is a file input/output.
 
 Detailed instructions for each step of the pipeline can be found on the corresponding links in the wiki table of contents.
 
